@@ -1,0 +1,148 @@
+{
+ "entry": {
+  "date": "2026-11-29",
+  "manifests": [
+   {
+    "path": "manifests/2026/11/29/002123-hourly.json",
+    "sha256": "1fe1b7661969b24cd7c85009164d686bdef585d1f51395ffb309e0c55eea9ca7"
+   },
+   {
+    "path": "manifests/2026/11/29/004642-daily.json",
+    "sha256": "9fdc86746756dde4179d46ffc331b6ad4528789cf72168c9c9bed465c447b555"
+   },
+   {
+    "path": "manifests/2026/11/29/004950-economy.json",
+    "sha256": "d083d531b7f4796ca64b7ee9ce25894f5a5237a037de14d7d3fe4d8b8de778ff"
+   },
+   {
+    "path": "manifests/2026/11/29/004957-sanctions.json",
+    "sha256": "c9b9d238013848dd5901ff262fab7976956dd6426320adefa70dde31320038b9"
+   },
+   {
+    "path": "manifests/2026/11/29/004958-aiprices.json",
+    "sha256": "197afbc059f2ccb02fe6fe6320dca745447522b66ff1ee8989e4c24cd037ff6c"
+   },
+   {
+    "path": "manifests/2026/11/29/004958-airetire.json",
+    "sha256": "0a297ab89727ba29b54bb31cfac7f7c4ce3b718000626394e0e4e03870e9d4df"
+   },
+   {
+    "path": "manifests/2026/11/29/005121-apispecs.json",
+    "sha256": "81e43069b8ae4d508364a32ca5d95806393817cc7d6e859c9f18c8fb2b1258ee"
+   },
+   {
+    "path": "manifests/2026/11/29/005213-webcensus.json",
+    "sha256": "f975f42f1d22d406fa2b799e7c1542002937df532e83c8c79468e244c4ef18d7"
+   },
+   {
+    "path": "manifests/2026/11/29/005612-packages.json",
+    "sha256": "710fc2e860c5dc6f3b2eb6e89f57c3a7ff8bd1d13319bafbf6561e5652393753"
+   },
+   {
+    "path": "manifests/2026/11/29/010025-checks.json",
+    "sha256": "aac26f169fe2581a08785297de98f1f06b764fafca0626af3f9abbc27db70e67"
+   },
+   {
+    "path": "manifests/2026/11/29/012122-hourly.json",
+    "sha256": "3aeb701646aab147cc352a955e808c21c2654e387d48433c631c142c2643e3c9"
+   },
+   {
+    "path": "manifests/2026/11/29/022122-hourly.json",
+    "sha256": "37999234ccbc272cdb5ccae203ecebe66887dba036f18b11a694b28ccae95e75"
+   },
+   {
+    "path": "manifests/2026/11/29/032125-hourly.json",
+    "sha256": "a8bc93614b1a324b3502fd5fd01b355b40eaac2ef0ff4220951e56f0ab3cf7e4"
+   },
+   {
+    "path": "manifests/2026/11/29/042122-hourly.json",
+    "sha256": "e27c0450c8e4009990d5e07f8ff848fa5db7bcb34e68f2595411f3f00d132957"
+   },
+   {
+    "path": "manifests/2026/11/29/052122-hourly.json",
+    "sha256": "331bf04f92f0c308baa5150f4b718aae6a56318f3c858675539688da1b82d72a"
+   },
+   {
+    "path": "manifests/2026/11/29/060053-discover.json",
+    "sha256": "7dccd77564e767a58fca74e8ecc043d41b926e8ee20d4627d2c645462baa5244"
+   },
+   {
+    "path": "manifests/2026/11/29/062128-hourly.json",
+    "sha256": "0088dd09177672e895f3ad90c3676a3d89a9e575f1b7e2490d96554f3d50d13b"
+   },
+   {
+    "path": "manifests/2026/11/29/072125-hourly.json",
+    "sha256": "0426765fe544637da25b4ff903ce1df523a52079bfd1cda78db9a3bd8456e798"
+   },
+   {
+    "path": "manifests/2026/11/29/082121-hourly.json",
+    "sha256": "b8f7b2dc742836cb68c7916d2657f89c56fcf46756c8c853bd7d9f79a451e0ed"
+   },
+   {
+    "path": "manifests/2026/11/29/092121-hourly.json",
+    "sha256": "f395e19b9284f5ac41c1c86c85c791fb71d7b7d136a2c769396a1e6e449e807d"
+   },
+   {
+    "path": "manifests/2026/11/29/102123-hourly.json",
+    "sha256": "bc6f3271098e34b63fbd62003ac409ecc328363651670c92a780b994bed114b8"
+   },
+   {
+    "path": "manifests/2026/11/29/112121-hourly.json",
+    "sha256": "656de1e516c3676f63c6793ab1d0f7fc9c903adc1d8d683abd6446c7cec7ee82"
+   },
+   {
+    "path": "manifests/2026/11/29/122126-hourly.json",
+    "sha256": "88cc91f4bb19410aeecb97660cb067a8d59c9c6bd6c8a3e19f2371d7a54b136c"
+   },
+   {
+    "path": "manifests/2026/11/29/132127-hourly.json",
+    "sha256": "1c2cff7bd6a81d8f74402fb6e2bd452feead41edf33ab4606c640b71f4bb96e2"
+   },
+   {
+    "path": "manifests/2026/11/29/142124-hourly.json",
+    "sha256": "ad211e677cb7cd3ca9030932d2b06346fa6368d5f8df6d0ee3efa84980aa4501"
+   },
+   {
+    "path": "manifests/2026/11/29/152128-hourly.json",
+    "sha256": "8cd9daeeb7768ca92c97728e43c7f0862c0d069af97f838c9144516b4f9b4b5a"
+   },
+   {
+    "path": "manifests/2026/11/29/162123-hourly.json",
+    "sha256": "a0e30ed6a7fd31242c740582437001d3bda433f97067a2426ec9d5faf30dc69b"
+   },
+   {
+    "path": "manifests/2026/11/29/172127-hourly.json",
+    "sha256": "f90ed806534e09065b26f61f124c86a2b594e130eafe32a7cf895aaef93c609f"
+   },
+   {
+    "path": "manifests/2026/11/29/182123-hourly.json",
+    "sha256": "d0c1855d1c78a71600f13fb8435394cd974780f29afe395a387780af322880f8"
+   },
+   {
+    "path": "manifests/2026/11/29/192119-hourly.json",
+    "sha256": "ed27014641576cc9bc5c29a44c5e68e8c2221cfdf8112f3f5578f3a06694e1d5"
+   },
+   {
+    "path": "manifests/2026/11/29/202123-hourly.json",
+    "sha256": "3f568fd57c48c29dd48ff24cdf585f0dc3b38112ff0c7042d873863cd1ba1bec"
+   },
+   {
+    "path": "manifests/2026/11/29/212122-hourly.json",
+    "sha256": "0e04bd3bfa2f0f359d582302b48bde27a456ac169f225dd6de4272cdcce952a3"
+   },
+   {
+    "path": "manifests/2026/11/29/222122-hourly.json",
+    "sha256": "1c60e9fec2eb81de98565340ec3ec1d4f217a293c35d04d9a04548bdfd9917c5"
+   },
+   {
+    "path": "manifests/2026/11/29/232122-hourly.json",
+    "sha256": "a432e4a2e1a4269a2845a408f77c97cd01a3840671d485ce31587f3873b6a02d"
+   }
+  ],
+  "count": 34,
+  "root": "d9930936f3993d079c92238ba6befb7c11dc14d0f86859c74b8ae4f595150508",
+  "created": "2026-11-30T01:04:25Z"
+ },
+ "key_id": "187e49f200625a2f",
+ "signature": "ecSF1Y3K4U5qdp4CLDqTrCjIyHpRoyYZbWGkRZpQ-WEml9nDFNJav6MkFompFrDNM0wSw-7RgPB4eXmd9K2IAw"
+}
